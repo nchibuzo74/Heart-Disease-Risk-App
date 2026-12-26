@@ -54,7 +54,6 @@ The score is **not** a percentage chance of disease, because class weighting inf
 | `app.py` | Streamlit app |
 | `model.json` | Model coefficients and scaling values |
 | `requirements.txt` | Python dependencies |
-| `train.py` (optional) | Rebuilds `model.json` from the dataset |
 
 ## 7. Run locally
 
