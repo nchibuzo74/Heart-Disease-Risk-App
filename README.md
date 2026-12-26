@@ -87,4 +87,4 @@ Calibrate the scores, validate on a separate dataset, test fairness across group
 
 ---
 
-Created by **Big Chibz**
+Created by **Chibuzo Nwankwo**
