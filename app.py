@@ -16,7 +16,7 @@ st.markdown("""<style>
 </style>
 <div class="hero"><h1>❤️ Heart Disease Risk Screening</h1>
 <p>Answer every question, then select <b>Assess risk</b>.</p></div>""", unsafe_allow_html=True)
-st.warning("Demonstration screening model, not a diagnosis. Nothing you enter is saved by this app's code.")
+st.warning("Demonstration screening model, not a diagnosis. Nothing you enter is saved by this app.")
 
 def pick(label, options):
     return st.selectbox(label, options, index=None, placeholder="Select")
