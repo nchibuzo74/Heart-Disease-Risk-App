@@ -62,13 +62,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-To retrain (needs the dataset):
-
-```bash
-pip install pandas scikit-learn openpyxl
-python train.py "path/to/dataset.xlsx"
-```
-
 ## 8. Deployment
 
 The app is hosted on Streamlit Community Cloud, with `app.py` as the main file. To update it, commit the changed files to the repository, then reboot the app if the change does not appear.
